@@ -15,7 +15,7 @@ LAUNCH_TIMESTAMP = int(time.time())
 
 WHATSAPP_TOKEN = "dT0r8H22LG6eFrF2A2dgKBaqAU5QcHIR"
 WHATSAPP_PHONE_ID = os.getenv("WHATSAPP_PHONE_ID", "").strip()
-API_KEY = os.getenv("PERPLEXITY_API_KEY")
+client = OpenAI(api_key=API_KEY, base_url="https://api.perplexity.ai")
 KASPI_NUMBER = "+77076440186"
 KASPI_NAME = "Отабек М"
 
